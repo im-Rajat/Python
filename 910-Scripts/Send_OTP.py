@@ -13,7 +13,7 @@ msg=f"Your One Time Password(OTP) is {rand}"
 def sms_send(a,msg):
     url="https://www.fast2sms.com/dev/bulk"
     params={
-        "authorization":"BGpeKNUy0VCi9vJHYlbkqLmxd5D72TFEnPs1Z6jXMRo4QSOthalEGXLCorvVKAqUtfQ8Dj2TsHxcykaN",
+        "authorization":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
         "sender_id":"SMSINI",
         "message":msg,
         "language":"english",

@@ -6,7 +6,7 @@ import urllib.request
 def index(request):
     if request.method == 'POST':
         city = request.POST['city']
-        res = urllib.request.urlopen('http://api.openweathermap.org/data/2.5/weather?q=' + city + '&appid=3d9b6b6982103b3440585665c19708a8').read()
+        res = urllib.request.urlopen('http://api.openweathermap.org/data/2.5/weather?q=' + city + '&appid=xxxxxxxxxxxxxxxxxxxxxxxx').read()
         json_data = json.loads(res)
         data = {
             "country_code": str(json_data['sys']['country']),
