@@ -9,7 +9,7 @@ Original files, kept as they were.
 
 ## Where did my old notes go?
 
-This repo now also holds my Django notes, which were in the separate [Django repo](https://github.com/im-Rajat/Django), and my Computer Vision notes, which were in the separate [Computer-Vision repo](https://github.com/im-Rajat/Computer-Vision).
+This repo now also holds my Django notes, which were in a separate Django repo, and my Computer Vision notes, which were in a separate Computer-Vision repo.
 
 | Old location | New place |
 |---|---|
@@ -31,4 +31,4 @@ This repo now also holds my Django notes, which were in the separate [Django rep
 
 The generated `__pycache__` / `.pyc` files (71 in the Django repo, 1 in the Computer-Vision repo) were not copied; Python makes them again when the code runs.
 
-The old files are still in git history (`git show main:01_Basics/README.md`), and in the Django and Computer-Vision repos.
+The old files are still in git history (`git show main:01_Basics/README.md`), and in the old Computer-Vision repo.
