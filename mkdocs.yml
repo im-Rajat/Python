@@ -1,7 +1,7 @@
 site_name: Rajat's Python Notes             # Name shown in the header and browser tab
 site_url: https://im-rajat.github.io/Python/ # Address of the live website
 # One-line description that search engines (Google etc.) show for the site
-site_description: Topic-wise Python notes, from the basics to web development with Flask, FastAPI and Django.
+site_description: Topic-wise Python notes, from the basics to web development with Flask, FastAPI and Django, and computer vision with OpenCV.
 
 # GitHub link in the header and the Edit button on every page
 repo_url: https://github.com/im-Rajat/Python # GitHub repo the header link points to
@@ -23,7 +23,7 @@ theme:
   name: material              # The Material for MkDocs look
   # variant: classic          # Zensical only: the old Material look. Off = Zensical's newer "modern" look (in use)
   features:                   # Optional theme features (a line starting with # is turned off)
-    - navigation.tabs         # Top bar tabs: Home, Basics, Web, More
+    - navigation.tabs         # Top bar tabs: Home, Basics, Web, Computer Vision, More
     - navigation.sections     # Shows each tab's pages as a group in the left sidebar
     - navigation.top          # "Back to top" button when you scroll up on a long page
     - navigation.instant      # Prevents full page reloads
@@ -91,9 +91,9 @@ extra_css:
   - assets/stylesheets/extra.css
   - assets/stylesheets/code-popup.css?v=3
 
-# Click a .py link and the code opens in a popup (GitHub Pages would download the file instead)
+# Click a link to a code file and the code opens in a popup (GitHub Pages would download many file types instead)
 extra_javascript:
-  - assets/javascripts/code-popup.js?v=2
+  - assets/javascripts/code-popup.js?v=3
 
 # Website menu: tabs, and the pages inside each tab, in this order
 nav:
@@ -108,6 +108,11 @@ nav:
       - Flask: 300-Flask/README.md
       - FastAPI: 310-FastAPI/README.md
       - Django: 320-Django/README.md
+  - Computer Vision:
+      - Overview: 400-Computer-Vision/README.md
+      - OpenCV in 3 Hours: 400-Computer-Vision/010-OpenCV-in-3-Hours/README.md
+      - Face Detection & Recognition: 400-Computer-Vision/020-Face-Detection-and-Recognition/README.md
+      - AI Module: 400-Computer-Vision/030-AI-Module/README.md
   - More:
       - Practice: 900-Practice/README.md
       - Scripts: 910-Scripts/README.md

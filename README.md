@@ -1,6 +1,6 @@
 # Python
 
-Topic-wise Python notes, from the basics to web development with Flask, FastAPI and Django. I followed different courses and websites for learning Python.
+Topic-wise Python notes, from the basics to web development with Flask, FastAPI and Django, and computer vision with OpenCV. I followed different courses and websites for learning Python.
 
 | # | Topic | What's inside |
 |---|---|---|
@@ -12,6 +12,7 @@ Topic-wise Python notes, from the basics to web development with Flask, FastAPI 
 | 300 | [Flask](300-Flask/README.md) | Flask REST API examples and a small Flask project |
 | 310 | [FastAPI](310-FastAPI/README.md) | Install, run with Uvicorn, a FastAPI app |
 | 320 | [Django](320-Django/README.md) | Create a project, templates, pages, PostgreSQL, REST framework auth, 6 course projects |
+| 400 | [Computer Vision](400-Computer-Vision/README.md) | OpenCV in 3 Hours, face detection and recognition, mask detection, the AI Module (3 topics inside) |
 
 - [Practice](900-Practice/README.md): assignments and first practice code
 - [Scripts](910-Scripts/README.md): small Python apps (OTP checker, WhatsApp bot)
@@ -22,3 +23,4 @@ Topic-wise Python notes, from the basics to web development with Flask, FastAPI 
 
 - [W3Schools Python Tutorial](https://www.w3schools.com/python/default.asp)
 - [Python Backend Web Development Course (with Django) - freeCodeCamp](https://www.youtube.com/watch?v=jBzwzrDvZ18&ab_channel=freeCodeCamp.org)
+- [LEARN OPENCV in 3 HOURS with Python | Including 3xProjects | Computer Vision](https://www.youtube.com/watch?v=WQeoO7MI0Bs&pp=ygUQT1BFTkNWIGluIDNIb3Vycw%3D%3D)

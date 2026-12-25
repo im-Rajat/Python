@@ -34,13 +34,15 @@ jobs:
       
       # Copy the notes into docs/ so the repo's top folder stays clean.
       # OneNote notebooks, zip files, the archived files, the Django project folders (database files and
-      # 15 MB of template assets) and HOW-TO-ADD-NOTES.md stay in the repo but are not published on the website.
+      # 15 MB of template assets), HOW-TO-ADD-NOTES.md and the big Computer Vision data files (trained models, Haar
+      # cascade XML files, the video, trained face data) stay in the repo but are not published on the website.
       - name: Hack to fix the folder structure dynamically
         run: |
           mkdir docs
           rsync -av --exclude='docs' --exclude='.git' --exclude='.github' --exclude='mkdocs.yml' \
             --exclude='*.one' --exclude='*.zip' --exclude='HOW-TO-ADD-NOTES.md' --exclude='__pycache__' \
             --exclude='/320-Django/*/' --exclude='/000-Archived/*/' \
+            --exclude='*.h5' --exclude='*.xml' --exclude='*.mp4' --exclude='*.yml' --exclude='*.pickle' --exclude='*.log' \
             ./ docs/
           
       # Build the static HTML files into the default 'site/' folder (Zensical reads mkdocs.yml).
